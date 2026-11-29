@@ -15,7 +15,7 @@ Each course has its own folder with a README that explains what it covers and ho
 
 ```
 learning-path/
-└── SQL/    Databases with MySQL: queries, relationships, joins, triggers, views and more
+└── sql/    Databases with MySQL: queries, relationships, joins, triggers, views and more
 ```
 
 ## Conventions
