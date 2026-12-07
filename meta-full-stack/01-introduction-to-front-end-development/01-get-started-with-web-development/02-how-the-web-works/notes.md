@@ -22,7 +22,7 @@ Este proceso se conoce como **Representación de páginas**.
 
 # ¿Qué es un navegador web y cómo funciona?
 
-Un Browser (navegador web) es una aplicacion de software que permite navegar en la World Wide Web o internet. La World Wibe Web(Red Informática Mundial) es un sistema de información que funciona a través de Internet y permite acceder a páginas y sitios web mediante navegadores, utilizando enlaces para navegar entre diferentes recursos.
+Un Browser (navegador web) es una aplicación de software que permite navegar en la World Wide Web o internet. La World Wide Web (Red Informática Mundial) es un sistema de información que funciona a través de Internet y permite acceder a páginas y sitios web mediante navegadores, utilizando enlaces o hipervínculos para navegar entre diferentes recursos.
 
 Se envia una solicitud desde el navegador hacia un servidor web y este da respuesta que trae el contenido que debe aparecer en el dispositivo. Cuando se accede al navegador, se puede visualizar la barra de direcciones o busqueda, donde se colocará la direccion a visitar. La direccion se conoce como URL (Uniform Resource Locator), traducida como Localizador Uniforme de Recursos.
 
@@ -44,3 +44,16 @@ Diferentes tipos de alojamiento:
 - Virtual Private Hosting: Es un servidor virtual con recursos de CPU dedicada, memoria y ancho de banda, todo esto fijo. Es poco probable que se vea afectado el rendimiento por otros VPS Hosting.
 - Dedicated Hosting: Es un servidor de hardware que está dedicado solo para nuestro uso. Puede utilizar todos los recursos de hardware disponibles: CPU, memoria y ancho de banda.
 - Cloud Hosting: El alojamiento en la nube utiliza una combinación de servidores físicos y virtuales. Su ventaja es que permite ampliar los recursos disponibles según las necesidades del sitio web. A medida que se necesiten más recursos, estos aumentarán el costo. Si la aplicación web crece, necesitará más recursos y el costo será mayor.
+
+# ¿Qué es un motor de búsqueda?
+
+Un motor de búsqueda es una herramienta que permite buscar información en Internet mediante palabras clave y muestra resultados relacionados con la búsqueda.
+
+Proceso:
+1. El usuario escribe palabras clave en el motor de búsqueda.
+2. El navegador envía la consulta al servidor del motor de búsqueda.
+3. El motor de búsqueda consulta su índice para encontrar información relacionada.
+4. Prepara y devuelve los resultados al navegador.
+5. El navegador muestra los resultados al usuario.
+6. Cuando el usuario hace clic en un resultado, el navegador realiza una nueva solicitud al servidor del sitio web seleccionado.
+7. El servidor envía los recursos de la página y el navegador los interpreta y muestra.
