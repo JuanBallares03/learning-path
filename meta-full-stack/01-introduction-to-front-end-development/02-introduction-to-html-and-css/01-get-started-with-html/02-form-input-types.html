@@ -1,0 +1,45 @@
+<!doctype html>
+
+<html>
+  <head></head>
+
+  <body>
+    <form action="/registration" method="post">
+      <label for="username">Username</label>
+      <input type="text" name="username" />
+      <br /><br />
+      <label for="password">Password</label>
+      <input type="password" /><br />
+      <input type="submit" />
+    </form>
+
+    <input type="checkbox" name="dog" value="dog" />
+    <label for="dog">I own a dog</label><br />
+    <input type="checkbox" name="cat" value="cat" />
+    <label for="cat">I own a cat</label><br />
+
+    <br><br>
+    <input type="radio" name="right" value="Right" />
+    <label for="right">I am right-handed</label><br />
+
+    <input type="radio" name="right" value="Left" />
+    <label for="left">I am left-handed</label><br />
+
+    <label for="age">age</label>
+    <input type="number" name="age"/>
+    <br>
+    <label for="email">email</label>
+    <input type="email" name="email"/>
+    <br>
+    <input type="file" name="file"/>
+    <br><br>
+
+    <textarea name="multiline" rows="5"></textarea>
+    <br>
+
+    <select name="food">
+      <option value="chocolate">Chocolate</option>
+      <option value="ice cream">Ice cream</option>
+    </select>
+  </body>
+</html>
